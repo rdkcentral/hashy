@@ -19,8 +19,8 @@ import (
 	"github.com/xmidt-org/medley"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/hashy"
-	"github.com/xmidt-org/hashy/config"
+	"github.com/rdkcentral/hashy"
+	"github.com/rdkcentral/hashy/config"
 )
 
 const (

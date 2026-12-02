@@ -13,7 +13,7 @@ import (
 	"codeberg.org/miekg/dns/dnsutil"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/hashy/hashyzap"
+	"github.com/rdkcentral/hashy/hashyzap"
 )
 
 const (

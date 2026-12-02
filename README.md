@@ -1,10 +1,14 @@
 # hashy
 
-[![Build Status](https://github.com/xmidt-org/hashy/workflows/CI/badge.svg)](https://github.com/xmidt-org/hashy/actions)
-[![codecov.io](https://codecov.io/github/xmidt-org/hashy/coverage.svg?branch=main)](https://codecov.io/github/xmidt-org/hashy?branch=main)
-[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/hashy/blob/main/LICENSE)
-[![GitHub release](https://img.shields.io/github/release/xmidt-org/hashy.svg)](https://github.com/xmidt-org/hashy/releases)
-[![PkgGoDev](https://pkg.go.dev/badge/github.com/xmidt-org/hashy)](https://pkg.go.dev/github.com/xmidt-org/hashy)
+[![Build Status](https://github.com/rdkcentral/hashy/workflows/CI/badge.svg)](https://github.com/rdkcentral/hashy/actions)
+[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/hashy/blob/main/LICENSE)
+[![GitHub release](https://img.shields.io/github/release/rdkcentral/hashy.svg)](https://github.com/rdkcentral/hashy/releases)
+[![PkgGoDev](https://pkg.go.dev/badge/github.com/rdkcentral/hashy)](https://pkg.go.dev/github.com/rdkcentral/hashy)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/hashy](https://github.com/xmidt-org/hashy).
+> The Go module path is now `github.com/rdkcentral/hashy`. To migrate, change
+> imports of `github.com/xmidt-org/hashy` to `github.com/rdkcentral/hashy`.
 
 ## Table of Contents
 

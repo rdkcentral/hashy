@@ -11,7 +11,7 @@ import (
 
 	"codeberg.org/miekg/dns"
 
-	"github.com/xmidt-org/hashy"
+	"github.com/rdkcentral/hashy"
 )
 
 const (

@@ -9,8 +9,8 @@ import (
 	"codeberg.org/miekg/dns"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/hashy/config"
-	"github.com/xmidt-org/hashy/hashyzap"
+	"github.com/rdkcentral/hashy/config"
+	"github.com/rdkcentral/hashy/hashyzap"
 )
 
 // NewServerLogger produces a sublogger appropriate for server-specific messages.

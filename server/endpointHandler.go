@@ -13,8 +13,8 @@ import (
 	"codeberg.org/miekg/dns/dnsutil"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/hashy"
-	"github.com/xmidt-org/hashy/service"
+	"github.com/rdkcentral/hashy"
+	"github.com/rdkcentral/hashy/service"
 )
 
 // EndpointRequest holds the information from a DNS question for responding with located endpoints.

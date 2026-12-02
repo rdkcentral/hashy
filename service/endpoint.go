@@ -6,7 +6,7 @@ package service
 import (
 	"net/netip"
 
-	"github.com/xmidt-org/hashy"
+	"github.com/rdkcentral/hashy"
 )
 
 // Endpoint is a single endpoint of a service.

@@ -11,7 +11,7 @@ import (
 	"go.uber.org/fx"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/hashy/config"
+	"github.com/rdkcentral/hashy/config"
 )
 
 // Info holds the components for a single DNS server.

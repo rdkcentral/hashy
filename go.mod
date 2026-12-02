@@ -1,4 +1,4 @@
-module github.com/xmidt-org/hashy
+module github.com/rdkcentral/hashy
 
 go 1.27.0
 

@@ -86,7 +86,7 @@ formatters:
       sections:
         - standard
         - default
-        - prefix(github.com/xmidt-org/hashy)
+        - prefix(github.com/rdkcentral/hashy)
   exclusions:
     generated: lax
     paths:

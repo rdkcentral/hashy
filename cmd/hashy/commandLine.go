@@ -16,9 +16,9 @@ import (
 	"go.uber.org/fx/fxevent"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/hashy/config"
-	"github.com/xmidt-org/hashy/server"
-	"github.com/xmidt-org/hashy/service"
+	"github.com/rdkcentral/hashy/config"
+	"github.com/rdkcentral/hashy/server"
+	"github.com/rdkcentral/hashy/service"
 )
 
 // CommandLine represents the hashy command line.
