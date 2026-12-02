@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Comcast Cable Communications Management, LLC
+# SPDX-License-Identifier: Apache-2.0
+---
+# codeberg.org/miekg/dns is BSD-3-Clause, but licensed's detector reports its
+# LICENSE as "other". Reviewed manually.
+reviewed:
+  go:
+    - codeberg.org/miekg/dns          # bsd-3-clause
+    - codeberg.org/miekg/dns/**/*     # bsd-3-clause
