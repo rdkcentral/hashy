@@ -7,7 +7,7 @@ import (
 	_ "embed"
 	"time"
 
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 )
 
 // Default is the server's default configuration.
