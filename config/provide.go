@@ -4,8 +4,8 @@
 package config
 
 import (
+	"github.com/rdkcentral/sallust"
 	"github.com/spf13/viper"
-	"github.com/xmidt-org/sallust"
 	"go.uber.org/fx"
 )
 
