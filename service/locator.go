@@ -8,8 +8,8 @@ import (
 	"sync"
 
 	"codeberg.org/miekg/dns"
-	"github.com/xmidt-org/medley"
-	"github.com/xmidt-org/medley/consistent"
+	"github.com/rdkcentral/medley"
+	"github.com/rdkcentral/medley/consistent"
 	"go.uber.org/zap"
 	"go.uber.org/zap/zapcore"
 )

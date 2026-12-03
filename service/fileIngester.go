@@ -16,7 +16,7 @@ import (
 
 	"codeberg.org/miekg/dns"
 	"codeberg.org/miekg/dns/dnsutil"
-	"github.com/xmidt-org/medley"
+	"github.com/rdkcentral/medley"
 	"go.uber.org/zap"
 
 	"github.com/rdkcentral/hashy"

@@ -5,8 +5,8 @@ go 1.27.0
 require (
 	codeberg.org/miekg/dns v0.6.152
 	github.com/alecthomas/kong v1.17.0
+	github.com/rdkcentral/medley v0.1.4
 	github.com/spf13/viper v1.21.0
-	github.com/xmidt-org/medley v0.1.2
 	github.com/xmidt-org/sallust v0.2.10
 	go.uber.org/fx v1.24.0
 	go.uber.org/zap v1.28.0
