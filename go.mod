@@ -6,7 +6,7 @@ require (
 	codeberg.org/miekg/dns v0.6.153
 	github.com/alecthomas/kong v1.17.0
 	github.com/rdkcentral/medley v0.1.5
-	github.com/rdkcentral/sallust v0.2.12
+	github.com/rdkcentral/sallust v0.2.13
 	github.com/spf13/viper v1.21.0
 	go.uber.org/fx v1.24.0
 	go.uber.org/zap v1.28.0
