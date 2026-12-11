@@ -3,7 +3,7 @@ module github.com/rdkcentral/hashy
 go 1.27.0
 
 require (
-	codeberg.org/miekg/dns v0.6.153
+	codeberg.org/miekg/dns v0.6.154
 	github.com/alecthomas/kong v1.17.0
 	github.com/rdkcentral/medley v0.1.5
 	github.com/rdkcentral/sallust v0.2.13
